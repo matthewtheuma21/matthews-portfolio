@@ -199,6 +199,12 @@ ul {
     color: black;
 }
 
+@media (max-width: 768px) {
+
+    .bottom-line {
+        margin-bottom: -20px;
+    }
+}
 
 /* =====================================
    PROJECT PAGE LAYOUT
