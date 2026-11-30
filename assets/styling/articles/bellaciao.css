@@ -190,6 +190,12 @@ ul {
     padding-top: 100px;
 }
 
+.top-line img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
 .bottom-line {
     display: block;
     font-weight: 700;
