@@ -150,10 +150,15 @@
 
                 <div class="masonry-gallery">
 
-                    <img src="assets/images/coaster.png" alt="Project image 1">
-                    <img src="assets/images/lawn-banner.png" alt="Project image 2">
-                    <img src="assets/images/lanyard.png" alt="Project image 3">
+                    <img src="assets/images/coaster.jpg" alt="Project image 1">
+                    <img src="assets/images/coe-logovarients.jpg" alt="Project image 2">
+                    <img src="assets/images/notebook.jpg" alt="Project image 3">
                     <img src="assets/images/luggage-tag.png" alt="Project image 4">
+
+                    <img src="assets/images/coe-stationary.jpg" alt="Project image 5">
+                    <img src="assets/images/mail-stamp.jpg" alt="Project image 6">
+                    <img src="assets/images/coe-giftbags.jpg" alt="Project image 7">
+                    <img src="assets/images/lanyard.png" alt="Project image 8">
                 </div>
 
             </section>
@@ -185,49 +190,6 @@
 
         // Play again whenever it's clicked
         star.addEventListener("click", spinStar);
-    </script>
-
-    <script>
-
-        const track = document.querySelector(".carousel-track");
-        const slides = document.querySelectorAll(".carousel-slide");
-
-        const next = document.querySelector(".next");
-        const prev = document.querySelector(".prev");
-
-        let index = 0;
-
-        function updateCarousel() {
-
-            track.style.transform =
-                `translateX(-${index * 100}%)`;
-
-        }
-
-        next.addEventListener("click", () => {
-
-            index++;
-
-            if (index >= slides.length) {
-                index = 0;
-            }
-
-            updateCarousel();
-
-        });
-
-        prev.addEventListener("click", () => {
-
-            index--;
-
-            if (index < 0) {
-                index = slides.length - 1;
-            }
-
-            updateCarousel();
-
-        });
-
     </script>
 
 </body>
