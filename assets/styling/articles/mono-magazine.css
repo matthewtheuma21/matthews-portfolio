@@ -240,14 +240,22 @@ ul {
 
 
 /* =====================================
-   PROJECT VIDEO (IMG)
+   PROJECT VIDEO
 ===================================== */
 
-.project-video img {
+.project-video {
     width: 100%;
     max-width: 1400px;
     margin: 100px auto 0;
     overflow: hidden;
+}
+
+.project-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
 /* =====================================
@@ -465,9 +473,64 @@ input {
     height: 100%;
 }
 
+/* =====================================
+   INTERACTIVE FLIP BOOK
+===================================== */
+
+input {
+    display: none;
+}
+
+/* FULL-WIDTH BOOK SECTION */
+
+.book-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: visible;
+}
+
 .book {
     display: flex;
-    margin-left: 300px;
+    width: 535px;
+    height: 504px;
+    margin: 70px 0;
+    padding: 0;
+
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* BOOK PAGES */
+
+.book img {
+    width: 100%;
+    height: 100%;
+}
+
+.flip-book {
+    width: 355px;
+    height: 504px;
+    flex: 0 0 355px;
+    position: relative;
+    perspective: 1500px;
+}
+
+/* =====================================
+   MOBILE BOOK RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+     .book-section {
+        width: 100vw;
+    }
+
+    .book {
+        zoom: clamp(0.55, calc((100vw - 24px) / 535), 1);
+        margin: 40px 0;
+    }
 }
 
 #cover {
@@ -477,13 +540,6 @@ input {
     align-items: center;
     flex-shrink: 0;
     /* prevents shrinking */
-}
-
-.flip-book {
-    width: 355px;
-    height: 504px;
-    position: relative;
-    perspective: 1500px;
 }
 
 .flip {
@@ -566,13 +622,29 @@ input {
     transition: all 0.2s ease;
 }
 
+/* =====================================
+   PRESS HERE TEXT
+===================================== */
+
+.book-right {
+    width: 180px;
+    height: 504px;
+    flex: 0 0 180px;
+    position: relative;
+    z-index: 20;
+
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+}
+
 .book-right h3 {
     font-size: 15px;
-    padding-right: 100px;
-    padding-left: 30px;
-    padding-top: 465px;
-    margin-bottom: 20px;
+    margin: 0 0 0 25px;
+    padding: 0;
     color: black;
+    white-space: nowrap;
 }
 
 #p1 {
