@@ -231,6 +231,27 @@ ul {
 }
 
 /* =====================================
+   PROJECT COMPLETION DATE
+===================================== */
+
+.project-introduction h1 {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.project-introduction .project-completion {
+    margin-top: -5px !important;
+    margin-bottom: 30px !important;
+    padding: 0 !important;
+
+    font-size: 15px;
+    font-weight: 400;
+    color: #ec9494;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+/* =====================================
    PROJECT INTRODUCTION
 ===================================== */
 
