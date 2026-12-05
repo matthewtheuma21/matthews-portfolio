@@ -221,6 +221,15 @@ ul {
     text-transform: uppercase;
 }
 
+@media (max-width: 768px) {
+    .project-introduction .project-completion {
+        font-size: 12px;
+        margin-top: 3px;
+    }
+}
+
+/* carousel */
+
 .carousel {
     overflow: hidden;
     width: 100%;
