@@ -348,6 +348,23 @@ ul {
     text-align: justify;
 }
 
+/* =====================================
+   MOBILE VERSION - PROJECT BRIEF
+===================================== */
+
+@media (max-width: 768px) {
+
+    .brief-columns {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .brief-column {
+        width: 100%;
+    }
+
+}
+
 /* footer */
 
 .footer-image {
